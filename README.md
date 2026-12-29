@@ -6,6 +6,7 @@ Un launcher portátil para organizar tus propias instalaciones de **War for Cybe
 
 ## Novedades de la versión 0.7.0
 
+- War también tiene el botón **Dependencias · ZIP**. Si ya tenías la 0.7.0 y no ves el botón en War, cierra el launcher y sustituye el ejecutable por el de [esta misma versión](https://github.com/patpuralu/Cybertron-Reborn/releases/download/v0.7.0/CybertronReborn.exe).
 - Cambia entre portadas y lista. Desde ambas vistas puedes iniciar una copia vinculada o abrir el asistente de instalación.
 - Elige una portada desde la galería. Las flechas de **Fondo** cambian la imagen de la ficha por separado.
 - Consulta los requisitos de cada juego desde su ficha. La web también incluye una calculadora de espacio libre.
@@ -16,7 +17,7 @@ Un launcher portátil para organizar tus propias instalaciones de **War for Cybe
 1. Descarga CybertronReborn.exe desde Releases y guárdalo en una carpeta de tu PC. El ejecutable no está firmado digitalmente. Puedes comprobar su SHA-256 con el archivo de la versión.
 2. Elige Autobot o Decepticon. Puedes cambiar de facción en cualquier momento.
 3. En **Mis juegos**, abre la ficha y pulsa **Vincular juego**. Selecciona `Binaries\TWFC.exe` para War o `Binaries\TFOC.exe` para Fall.
-4. Si necesitas ayuda con Fall, el botón **Dependencias · ZIP** guarda el [README paso a paso](https://github.com/patpuralu/Cybertron-Reborn/releases/latest/download/Fall-Dependencias.zip) con enlaces de Microsoft. El ZIP no contiene instaladores.
+4. Si el juego no arranca, pulsa **Dependencias · ZIP** en su ficha. También puedes descargar la guía de [War](https://github.com/patpuralu/Cybertron-Reborn/releases/latest/download/War-Dependencias.zip) o la de [Fall](https://github.com/patpuralu/Cybertron-Reborn/releases/latest/download/Fall-Dependencias.zip). Cada ZIP contiene solo un README con instrucciones y enlaces oficiales.
 5. Pulsa **Jugar**. En **Gestionar** puedes actualizar la ruta o desvincular el juego conservando tus archivos.
 
 En la biblioteca, **Ctrl + 1** abre War y **Ctrl + 2** abre Fall. **Esc** cierra una vista o vuelve al catálogo. **F11** amplía o restaura la ventana.

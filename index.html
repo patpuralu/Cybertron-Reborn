@@ -429,6 +429,9 @@ input:focus-visible{outline:2px solid var(--a)}
 #info h2{font-size:clamp(23px,2.25vw,35px);line-height:1.1;max-width:11em;text-wrap:balance}
 #info #story{font-size:15px;line-height:1.6;margin-block:16px}
 #info #bin{color:#a6b6ce}
+#info .game-guides a{width:fit-content;margin-top:16px;padding:10px 15px;gap:10px;color:var(--a);border:1px solid rgba(var(--light),.65);background:rgba(var(--light),.07)}
+#info .game-guides a:hover{background:var(--a);color:var(--bg)}
+#info .game-guides svg{color:inherit}
 #info .actions{gap:18px;flex-wrap:wrap}
 #info .guide{font-size:15px;gap:7px}
 #photoCaption{border:0;margin:13px 0 0;padding:0}
@@ -776,7 +779,7 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   <div class="step"><button aria-controls="step-game" aria-expanded="true" data-screen="appshot"><span>02</span>Abre la biblioteca<svg><use href="#chev"/></svg></button>
    <p id="step-game">Elige portadas o lista en <b>Mis juegos</b>. Pulsa el título para abrir su ficha o <b>Jugar</b> para iniciar una copia vinculada. Usa <b>Ctrl + 1</b> para War y <b>Ctrl + 2</b> para Fall. Con <b>F11</b> amplías o restauras la ventana.</p></div>
   <div class="step"><button aria-controls="step-install" aria-expanded="false" data-screen="gameshot"><span>03</span>Instala o vincula<svg><use href="#chev"/></svg></button>
-   <p id="step-install" hidden>Si ya lo tienes, pulsa <b>Vincular juego</b> y elige su ejecutable en Binaries. Para un RAR compatible, pulsa <b>Instalar</b> y elige una carpeta. La ficha de Fall también incluye la guía de dependencias en ZIP.</p></div>
+   <p id="step-install" hidden>Si ya lo tienes, pulsa <b>Vincular juego</b> y elige su ejecutable en Binaries. Para un RAR compatible, pulsa <b>Instalar</b> y elige una carpeta. En cada ficha, <b>Dependencias · ZIP</b> guarda la guía de ese juego.</p></div>
   <div class="step"><button aria-controls="step-cover" aria-expanded="false" data-screen="galleryshot"><span>04</span>Cambia la portada<svg><use href="#chev"/></svg></button>
    <p id="step-cover" hidden>Abre una imagen y pulsa <b>Usar como portada</b>. Con <b>Esc</b> vuelves al juego. Las flechas de <b>Fondo</b> cambian la imagen de la ficha sin tocar la portada. La web y el launcher guardan sus preferencias por separado.</p></div>
   <div class="step"><button aria-controls="step-manage" aria-expanded="false" data-screen="manageshot"><span>05</span>Gestiona tu instalación<svg><use href="#chev"/></svg></button>
@@ -788,7 +791,8 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
 <h2><i></i>Preguntas frecuentes</h2>
 <label class="filter"><svg><circle cx="10" cy="10" r="7"/><path d="M15 15L22 22"/></svg><input id="search" type="search" placeholder="Busca en la ayuda" aria-label="Buscar en la ayuda"></label><p id="empty" role="status" hidden>Sin resultados. Prueba con «Fall», «vincular» o «facción».</p>
 <details><summary>¿Dónde están los juegos después de descargar el launcher?</summary><p>Las dos fichas aparecen en Biblioteca. Los juegos se preparan por separado y requieren una copia autorizada. El archivo que descargas de esta página no incluye juegos, claves ni licencias.</p></details>
-<details><summary>¿Qué dependencias necesita Fall of Cybertron?</summary><p>En la ficha de Fall, pulsa <b>Dependencias · ZIP</b> o <a href="https://github.com/patpuralu/Cybertron-Reborn/releases/latest/download/Fall-Dependencias.zip" download>descarga aquí la guía de Windows</a>. Extrae el ZIP y abre README.txt. Encontrarás pasos para comprobar la instalación y enlaces oficiales de DirectX y Visual C++. El ZIP contiene solo la guía.</p></details>
+<details><summary>¿Qué dependencias necesita War for Cybertron?</summary><p>En la ficha de War, pulsa <b>Dependencias · ZIP</b> o <a href="https://github.com/patpuralu/Cybertron-Reborn/releases/latest/download/War-Dependencias.zip" download>descarga la guía de War</a>. Extrae el ZIP y abre README.txt. Sigue el apartado que coincida con tu error de DirectX, Visual C++ x86 o NVIDIA PhysX. El ZIP contiene solo la guía.</p></details>
+<details><summary>¿Qué dependencias necesita Fall of Cybertron?</summary><p>En la ficha de Fall, pulsa <b>Dependencias · ZIP</b> o <a href="https://github.com/patpuralu/Cybertron-Reborn/releases/latest/download/Fall-Dependencias.zip" download>descarga la guía de Fall</a>. Extrae el ZIP y abre README.txt. Encontrarás pasos para comprobar la instalación y enlaces oficiales de DirectX y Visual C++. El ZIP contiene solo la guía.</p></details>
 <details><summary>¿Qué archivo debo vincular?</summary><p>Busca la carpeta Binaries del juego instalado. Elige <b>TWFC.exe</b> para War for Cybertron o <b>TFOC.exe</b> para Fall of Cybertron.</p></details>
 <details><summary>¿Qué diferencia hay entre desvincular y desinstalar?</summary><p>En Gestionar, Desvincular olvida la ruta sin borrar nada. Desinstalar te pide confirmación y utiliza el método disponible para esa copia. Las partidas y los mods pueden estar en otras carpetas. Guarda una copia antes de desinstalar.</p></details>
 <details><summary>¿Cómo recupero las portadas originales?</summary><p>En la ficha del juego, abre la galería. Pulsa <b>Restaurar original</b> en el launcher o <b>Restaurar</b> en la web. Solo cambia la portada de ese juego.</p></details>
@@ -824,6 +828,10 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
  <div class="kicker" id="year"></div><h2 id="info-title"></h2><p id="story"></p>
  <dl class="facts"><div><dt>Disco</dt><dd id="disk"></dd></div><div><dt>RAM</dt><dd>2 GB</dd></div><div><dt>VRAM</dt><dd id="vram"></dd></div></dl>
  <p id="bin"></p>
+ <div class="game-guides">
+  <a class="guide" href="https://github.com/patpuralu/Cybertron-Reborn/releases/latest/download/War-Dependencias.zip" download aria-label="Descargar el README de War for Cybertron en ZIP"><svg><use href="#down"/></svg>Dependencias · ZIP</a>
+  <a class="guide" href="https://github.com/patpuralu/Cybertron-Reborn/releases/latest/download/Fall-Dependencias.zip" download aria-label="Descargar el README de Fall of Cybertron en ZIP" hidden><svg><use href="#down"/></svg>Dependencias · ZIP</a>
+ </div>
  <div class="actions"><a class="guide" href="#requisitos">Requisitos <svg><use href="#arrow"/></svg></a><a class="guide" href="#guia">Cómo jugar <svg><use href="#arrow"/></svg></a></div>
  <button id="switchGame"></button>
 </div>
@@ -914,6 +922,7 @@ all('[data-game]').forEach(b=>b.onclick=()=>{
   const game=Number(b.dataset.game);
   const [,year,story,file]=data[game];
   openGallery(game);
+  all('.game-guides a').forEach((link,index)=>link.hidden=index!==game);
   q('#disk').textContent=game===0?'9 GB':'8,4 GB';
   q('#vram').textContent=game===0?'256 MB':'512 MB';
   q('#switchGame').textContent=game===0?'Ver Fall of Cybertron →':'Ver War for Cybertron →';
@@ -924,7 +933,7 @@ all('[data-game]').forEach(b=>b.onclick=()=>{
   if(!info.open)info.showModal();
   info.scrollTop=0;
 });
-all('#info a').forEach(a=>a.onclick=()=>info.close());
+all('#info a:not([download])').forEach(a=>a.onclick=()=>info.close());
 function motion(paused){
   document.documentElement.classList.toggle('still',paused);
   q('#motion use').setAttribute('href',paused?'#play':'#pause');
