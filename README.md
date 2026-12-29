@@ -2,15 +2,24 @@
 
 [Visitar la web](https://patpuralu.github.io/Cybertron-Reborn/) · [Descargar para Windows](https://github.com/patpuralu/Cybertron-Reborn/releases/latest/download/CybertronReborn.exe) · [Ver versiones](https://github.com/patpuralu/Cybertron-Reborn/releases)
 
-Un launcher portátil para organizar tus propias instalaciones de **War for Cybertron** y **Fall of Cybertron** en Windows. Elige tu facción y pulsa una de las dos portadas de la biblioteca para entrar en la ficha del juego.
+Un launcher portátil para organizar tus propias instalaciones de **War for Cybertron** y **Fall of Cybertron** en Windows. En la web, pulsa **Ver launcher** para recorrer cinco capturas antes de descargarlo.
+
+## Novedades de la versión 0.7.0
+
+- Cambia entre portadas y lista. Desde ambas vistas puedes iniciar una copia vinculada o abrir el asistente de instalación.
+- Elige una portada desde la galería. Las flechas de **Fondo** cambian la imagen de la ficha por separado.
+- Consulta los requisitos de cada juego desde su ficha. La web también incluye una calculadora de espacio libre.
+- Elige entre Autobot y Decepticon en el selector renovado. La web y el launcher guardan sus preferencias por separado.
 
 ## Primeros pasos
 
 1. Descarga CybertronReborn.exe desde Releases y guárdalo en una carpeta de tu PC. El ejecutable no está firmado digitalmente. Puedes comprobar su SHA-256 con el archivo de la versión.
 2. Elige Autobot o Decepticon. Puedes cambiar de facción en cualquier momento.
-3. En Mis juegos, pulsa la portada que quieras abrir. Para una instalación existente, selecciona **Vincular juego** y busca TWFC.exe o TFOC.exe en la carpeta Binaries.
+3. En **Mis juegos**, abre la ficha y pulsa **Vincular juego**. Selecciona `Binaries\TWFC.exe` para War o `Binaries\TFOC.exe` para Fall.
 4. Si necesitas ayuda con Fall, el botón **Dependencias · ZIP** guarda el [README paso a paso](https://github.com/patpuralu/Cybertron-Reborn/releases/latest/download/Fall-Dependencias.zip) con enlaces de Microsoft. El ZIP no contiene instaladores.
-5. Pulsa **Mis juegos** o Escape para volver al catálogo.
+5. Pulsa **Jugar**. En **Gestionar** puedes actualizar la ruta o desvincular el juego conservando tus archivos.
+
+En la biblioteca, **Ctrl + 1** abre War y **Ctrl + 2** abre Fall. **Esc** cierra una vista o vuelve al catálogo. **F11** amplía o restaura la ventana.
 
 El launcher requiere Windows con .NET Framework 4.8. La preparación opcional de archivos RAR compatibles utiliza tar.exe de Windows. Usa únicamente copias autorizadas y de confianza. La descarga no proporciona juegos, claves ni licencias.
 
